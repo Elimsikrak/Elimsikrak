@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Susmita! 👋
 
-<!--
-**Elimsikrak/Elimsikrak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Bachelor in Computer Applications (BCA) student and a passionate developer who loves bridging the gap between hardware and software. 
 
-Here are some ideas to get you started:
+### 🛠️ What I Do:
+- **Web Development:** Crafting full-stack web applications.
+- **Cybersecurity:** Learning ethical hacking, network security, and vulnerability research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tech Stack:
+- **Languages & Web:** HTML, CSS, JavaScript, PHP, MySQL
+- **Hardware:** Arduino, IoT Sensors
+
+### 🌱 Current Focus:
+Deepening my knowledge in Full-Stack Web Development and sharpening my skills with security tools.
+
+📫 **How to reach me:** ms.karkisusmita@gmail.com
