@@ -1,16 +1,39 @@
-# Hi there, I'm Susmita! 👋
+# Hi there, I'm Susmita Karki 👋
 
-I am a Bachelor in Computer Applications (BCA) student and a passionate developer who loves bridging the gap between hardware and software. 
+BCA Student passionate about bridging the gap between full-stack web applications, IoT hardware, and cybersecurity.
 
-### 🛠️ What I Do:
-- **Web Development:** Crafting full-stack web applications.
-- **Cybersecurity:** Learning ethical hacking, network security, and vulnerability research.
+---
 
-### 🧰 Tech Stack:
-- **Languages & Web:** HTML, CSS, JavaScript, PHP, MySQL
-- **Hardware:** Arduino, IoT Sensors
+### 🛠️ Tech Stack
 
-### 🌱 Current Focus:
-Deepening my knowledge in Full-Stack Web Development and sharpening my skills with security tools.
+**Languages & Web Development**
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%2300000F.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-📫 **How to reach me:** ms.karkisusmita@gmail.com
+**Mobile Development**
+![React Native](https://img.shields.io/badge/react_native-%2320232A.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+
+**IoT & Hardware**
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+
+---
+
+### 📌 Current Focus & Learning
+- 🌐 Deepening full-stack web development expertise.
+- 🔒 Exploring ethical hacking, network security, and vulnerability assessments.
+- 🤖 Building smart systems integrating IoT sensors with web dashboards.
+
+---
+
+### 📊 GitHub Stats
+![Susmita's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Elimsikrak&show_icons=true&theme=radial)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Elimsikrak&layout=compact&theme=radial)
+
+---
+
+### 📫 Connect With Me
+- 🌐 **Portfolio:** [susmitakarkii.com.np](https://susmitakarkii.com.np)
+- 📧 **Email:** [ms.karkisusmita@gmail.com](mailto:ms.karkisusmita@gmail.com)
