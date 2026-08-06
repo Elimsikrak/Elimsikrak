@@ -35,5 +35,5 @@ BCA Student passionate about bridging the gap between full-stack web application
 ---
 
 ### 📫 Connect With Me
-- 🌐 **Portfolio:** [susmitakarkii.com.np](https://susmitakarkii.com.np)
+- 🌐 **Portfolio:** [https://elimsikrak.github.io/Portfolio/]
 - 📧 **Email:** [ms.karkisusmita@gmail.com](mailto:ms.karkisusmita@gmail.com)
